@@ -1,0 +1,19 @@
+{
+  "cell": [
+    32,
+    40
+  ],
+  "fps": 8,
+  "rows": {
+    "idle_front": 0,
+    "idle_back": 1,
+    "walk_front": 2,
+    "walk_back": 3,
+    "walk_left": 4,
+    "walk_right": 5,
+    "place": 6,
+    "damage": 7,
+    "victory": 8,
+    "defeat": 9
+  }
+}
